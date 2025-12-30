@@ -1,0 +1,1 @@
+obj-m := vm_disk.o
